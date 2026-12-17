@@ -7,11 +7,10 @@ are not included.
 
 ## Download
 
-Get the hardware-targeted archive and checksum from the
-[v0.7.5 CachyOS release](https://github.com/nguyenbh295/vodka-for-cachyos-amd/releases/tag/v0.7.5-cachyos-5600x-6700xt):
+Download the hardware-targeted archive and checksum from the repository:
 
-- [Linux/AMD archive](https://github.com/nguyenbh295/vodka-for-cachyos-amd/releases/download/v0.7.5-cachyos-5600x-6700xt/vodka-v0.7.5-linux-amd-optimized-5600x-6700xt.tar.gz)
-- [SHA-256 checksum](https://github.com/nguyenbh295/vodka-for-cachyos-amd/releases/download/v0.7.5-cachyos-5600x-6700xt/vodka-v0.7.5-linux-amd-optimized-5600x-6700xt.tar.gz.sha256)
+- [Linux/AMD archive](https://github.com/nguyenbh295/vodka-for-cachyos-amd/raw/refs/heads/main/vodka-v0.7.5-linux-amd-optimized.tar.gz)
+- [SHA-256 checksum](https://github.com/nguyenbh295/vodka-for-cachyos-amd/raw/refs/heads/main/vodka-v0.7.5-linux-amd-optimized.tar.gz.sha256)
 
 Verify and install:
 
